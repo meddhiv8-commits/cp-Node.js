@@ -1,0 +1,1 @@
+This project introduces the basics of creating a simple server with http and handling file operations using fs in Node.js. It covers how to manage requests, send responses, and read from or write to files—essential foundations for backend development
